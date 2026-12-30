@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 #ifndef _E7RGB_MATRIX_h
 #define _E7RGB_MATRIX_h
 

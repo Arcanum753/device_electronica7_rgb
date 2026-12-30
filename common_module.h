@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 
 #ifndef _DEVICE_E7RGB_COMMON_MODULE_h
 #define _DEVICE_E7RGB_COMMON_MODULE_h

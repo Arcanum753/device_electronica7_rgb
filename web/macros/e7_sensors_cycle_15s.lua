@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- E7 RGB: one sensor reading every 30 s, clock (green) in between.
 -- Each reading is labeled (e.g. "T1=27.0C") and gets its own color; the
 -- label is longer than 4 chars, so e7.show switches to ticker automatically.
